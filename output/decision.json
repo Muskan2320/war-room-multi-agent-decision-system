@@ -1,0 +1,108 @@
+{
+  "decision": "Pause",
+  "rationale": {
+    "key_drivers": [
+      "DAU dropped by 300",
+      "Crash rate increased by 0.025",
+      "Latency increased by 120 ms",
+      "Conversion dropped by 0.05",
+      "Negative feedback higher than positive (9 vs 6)"
+    ],
+    "summary": "Declining engagement, rising failures and negative sentiment indicate degraded user experience and justify pausing rollout to prevent further impact",
+    "agent_insights": {
+      "pm": {
+        "user_impact": "Moderate to High",
+        "key_concerns": [
+          "Increased latency",
+          "Occasional crashes on Android devices",
+          "Payment gateway instability"
+        ],
+        "recommendation": "Pause"
+      },
+      "data": {
+        "trends": "Daily Active Users (DAU) dropped by 300, crash rate increased by 2.5%, latency increased by 120ms, conversion rate dropped by 5%, and tickets increased by 25",
+        "anomalies": [
+          "DAU drop",
+          "crash rate increase",
+          "latency increase",
+          "conversion rate drop",
+          "ticket increase"
+        ],
+        "risk_level": "medium"
+      },
+      "marketing": {
+        "sentiment": "negative",
+        "issues": [
+          "low satisfaction rate",
+          "high number of negative feedback"
+        ],
+        "advice": "conduct further analysis to identify root causes and implement changes to improve customer experience"
+      },
+      "decision": {
+        "decision": "Pause",
+        "reason": "Moderate to high user impact, increased latency, occasional crashes on Android devices, payment gateway instability, and negative customer sentiment, along with a medium risk level and various anomalies, necessitate a pause to assess and address technical issues."
+      }
+    }
+  },
+  "risk_register": {
+    "risks": [
+      "Conversion rate drop",
+      "Crash rate increase",
+      "Dau drop",
+      "Increased latency",
+      "Latency increase",
+      "Occasional crashes on android devices",
+      "Payment gateway instability",
+      "Ticket increase"
+    ],
+    "mitigation": [
+      "Pause current operations to assess and address technical issues",
+      "Conduct further analysis to identify root causes of negative trends and anomalies",
+      "Implement changes to improve customer experience and satisfaction rate",
+      "Optimize payment gateway for stability and security",
+      "Enhance mobile app performance on Android devices"
+    ],
+    "gaps": [
+      "Inadequate testing and quality assurance processes",
+      "Insufficient monitoring and analytics capabilities",
+      "Lack of effective communication channels with customers",
+      "Inadequate resources allocated to address technical issues and improve customer experience"
+    ]
+  },
+  "action_plan_24_48h": [
+    {
+      "action": "Pause rollout immediately",
+      "owner": "Engineering Team"
+    },
+    {
+      "action": "Fix Android crash issues",
+      "owner": "Engineering Team"
+    },
+    {
+      "action": "Reduce API latency to acceptable threshold (<250ms)",
+      "owner": "Engineering Team"
+    },
+    {
+      "action": "Stabilize payment gateway failures",
+      "owner": "Engineering Team"
+    },
+    {
+      "action": "Monitor recovery metrics for 24\u201348 hours",
+      "owner": "Engineering Team"
+    }
+  ],
+  "communication_plan": {
+    "internal": "Share metrics degradation, risks and action plan with stakeholders",
+    "external": "Acknowledge ongoing issues, provide ETA for fixes, and reassure users of active resolution"
+  },
+  "confidence_score": {
+    "score": 0.2,
+    "level": "Low",
+    "reason": "Based on severity of metric degradation and negative feedback",
+    "improve_by": [
+      "Collect more user feedback",
+      "Run controlled A/B rollout",
+      "Stabilize crash and latency issues"
+    ]
+  }
+}
