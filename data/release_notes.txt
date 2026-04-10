@@ -1,0 +1,5 @@
+New feature rollout: Smart Recommendations Engine
+Known issues:
+- Increased latency under high load
+- Occasional crashes in Android devices
+- Payment gateway instability reported

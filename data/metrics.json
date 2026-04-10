@@ -1,0 +1,9 @@
+{
+  "day_1": {"dau": 1200, "retention": 0.45, "crash_rate": 0.02, "latency": 200, "conversion": 0.12, "tickets": 20},
+  "day_2": {"dau": 1300, "retention": 0.47, "crash_rate": 0.021, "latency": 210, "conversion": 0.13, "tickets": 22},
+  "day_3": {"dau": 1250, "retention": 0.44, "crash_rate": 0.025, "latency": 220, "conversion": 0.11, "tickets": 25},
+  "day_4": {"dau": 1100, "retention": 0.40, "crash_rate": 0.03, "latency": 250, "conversion": 0.10, "tickets": 30},
+  "day_5": {"dau": 1000, "retention": 0.38, "crash_rate": 0.035, "latency": 270, "conversion": 0.09, "tickets": 35},
+  "day_6": {"dau": 950, "retention": 0.36, "crash_rate": 0.04, "latency": 300, "conversion": 0.08, "tickets": 40},
+  "day_7": {"dau": 900, "retention": 0.35, "crash_rate": 0.045, "latency": 320, "conversion": 0.07, "tickets": 45}
+}
